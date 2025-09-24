@@ -18,7 +18,7 @@ Bu proje, web sitesinin responsive ve gelişmiş hamburger menüsünü içermekt
 Kurulum ve Çalıştırma:
 
 1. Depoyu klonla veya zipten çıkar:
-   git clone <repo-url>
+   git clone https://github.com/yarderun/htmlSablon.git
 
 2. Node.js bağımlılıklarını yükle:
    npm install -y
