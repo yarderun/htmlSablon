@@ -1,0 +1,134 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+nav {
+  width: 100%;
+  height: 70px;
+  background: linear-gradient(90deg, #111, #222);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff5733;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.3s;
+}
+
+nav .logo:hover {
+  transform: scale(1.05);
+}
+
+.menu-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.menu-wrapper ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu-wrapper ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #eee;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.menu-wrapper ul li a:hover,
+.menu-wrapper ul li a.navbarkenarlikacik {
+  background: #ff5733;
+  color: #fff;
+}
+
+.extra button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #ff5733;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.extra button:hover {
+  background: #e64a2e;
+  transform: translateY(-2px);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  transition: 0.4s;
+}
+
+.hamburger.active div:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active div:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active div:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobil menü */
+@media (max-width: 768px) {
+  .menu-wrapper ul {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    flex-direction: column;
+    width: 200px;
+    background: #111;
+    gap: 20px;
+    padding: 20px;
+    transition: right 0.3s ease;
+    height: calc(100% - 70px);
+  }
+
+  .menu-wrapper ul.show {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .extra {
+    display: none;
+  }
+}

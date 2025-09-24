@@ -1,0 +1,15 @@
+{
+  "name": "serverhtmlsablonu",
+  "version": "1.0.0",
+  "description": "server html şablonu karışık döküman",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Zuical Team",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
